@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Pool Aim Assistant</string>
+    <string name="channel_id">aim_assistant</string>
+    <string name="notif_title">Pool Aim Assistant running</string>
+    <string name="notif_text">Screen analysis active. Tap to open and stop.</string>
+</resources>

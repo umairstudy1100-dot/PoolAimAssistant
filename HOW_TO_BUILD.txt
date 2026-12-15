@@ -1,0 +1,29 @@
+=====  Pool Aim Assistant - GitHub se APK banane ka tareeqa  =====
+
+1) Is zip ko extract karo. "PoolAimAssistant" folder ke andar yeh sab hona chahiye:
+   .github  app  .gitignore  build.gradle.kts  gradle.properties  settings.gradle.kts
+   (.github folder hidden ho sakta hai - Windows: View > Show > Hidden items)
+
+2) github.com par login -> New repository -> naam: PoolAimAssistant -> Create.
+
+3) Repo page par "uploading an existing file" click karo.
+   Folder ke ANDAR ki saari cheezein (.github, app, aur teeno .kts/.properties files, .gitignore)
+   drag & drop karo -> "Commit changes".
+
+   Agar .github upload na ho:
+     Add file > Create new file > naam mein likho:  .github/workflows/build.yml
+     aur build.yml ka content paste karo > Commit.
+
+4) Upar "Actions" tab kholo -> "Build APK" chal raha hoga (peela circle).
+   Na chale to: Build APK > Run workflow.
+
+5) 4-8 minute baad green tick aaye to us run par click karo,
+   neeche "Artifacts" mein PoolAimAssistant-debug-apk download karo.
+   Zip extract karo -> app-debug.apk mil jayegi.
+
+6) Phone mein APK install karo (Install unknown apps allow karna padega).
+
+7) App kholo > Start Aim Assistant > overlay permission do > screen capture Allow >
+   phir 8 Ball Pool kholo.
+
+Agar red cross aaye: run kholo > fail hone wale step ka error text copy karke mujhe bhej do.
